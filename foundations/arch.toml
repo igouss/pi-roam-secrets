@@ -1,0 +1,30 @@
+# Tier-0 architecture boundaries for igouss/pi-roam-secrets
+tier = 0
+
+[[unit]]
+name = "pi-roam-secrets-kit"
+path = "."
+language = "typescript"
+role = "kit"
+files = ["plugin.ts"]
+
+[[unit]]
+name = "pi-roam-secrets-api"
+path = "."
+language = "typescript"
+role = "api"
+files = ["messages.ts", "contract.ts"]
+
+[[unit]]
+name = "pi-roam-secrets-shell"
+path = "."
+language = "typescript"
+role = "entry"
+files = [
+  "contract.server.ts",
+  "own.server.ts",
+  "server.ts",
+  "system-loader.ts",
+  "web.tsx",
+  "worker.ts",
+]
