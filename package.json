@@ -25,15 +25,17 @@
     "check:plugin": "pi-plugin-check",
     "check": "npm run typecheck && npm run lint && npm run check:plugin",
     "test:server": "node --disable-warning=ExperimentalWarning --import @earendil-works/pi-roam/v1/testing/register --test --test-timeout=60000 test/*.test.ts",
-    "test": "npm run test:server"
+    "test:page": "pi-plugin-test-pages --prefix pi-roam-secrets-page-",
+    "test": "npm run test:server && npm run test:page"
   },
   "dependencies": {
-    "@igouss/pi-roam-kit": "github:igouss/pi-roam-kit#v0.1.3",
+    "@igouss/pi-roam-kit": "github:igouss/pi-roam-kit#v0.1.4",
     "yaml": "^2.7.0"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.12",
     "@earendil-works/pi-roam": "^1.12.0",
+    "@testing-library/dom": "10.4.2",
     "@types/node": "^26.6.12",
     "typescript": "^7.1.2"
   },
