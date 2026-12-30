@@ -1,0 +1,46 @@
+import { secretsStorePlugin } from "./plugin.ts";
+
+/** English UI strings for `igouss.secrets`. */
+export const messages = secretsStorePlugin.messages({
+  en: {
+    storeTitle: "Secret Store",
+    tickRead: "Inspect secret keys (metadata only, never values)",
+    tickManage: "Manage Pi Roam secrets",
+    tickAgentTools: "Use read-only secret inventory tools",
+    ownerOnly: "Only the machine owner can manage Pi Roam secrets.",
+    sectionSystemTitle: "System Secrets (Read-Only)",
+    sectionSystemHelp:
+      "Provided by the host environment. Rotate or add these in your host/deployment secret store; Pi Roam never copies their values into its database.",
+    sectionSystemEmpty: "No external system secrets are currently mounted.",
+    sectionManagedTitle: "Pi Roam Secrets (Managed)",
+    sectionManagedHelp:
+      "Owned by this Pi Roam instance and encrypted using the Pi Secrets vault. Values are write-only and never exposed to pages or agents.",
+    sectionManagedEmpty: "No Pi Roam-managed secrets yet.",
+    formTitle: "Add or Rotate Pi Roam Secret",
+    keyLabel: "Key",
+    keyPlaceholder: "e.g. linear/api-key",
+    valueLabel: "Secret value",
+    valuePlaceholder: "Paste new secret value (write-only)",
+    descriptionLabel: "Description (optional)",
+    descriptionPlaceholder: "What this secret is used for",
+    saveButton: "Save secret",
+    savingButton: "Saving…",
+    refreshButton: "Reload system secrets",
+    rotateButton: "Rotate",
+    deleteButton: "Delete",
+    badgeReadOnly: "Read-only",
+    badgeManaged: "Managed",
+    savedNotice: "Secret saved to the Pi Roam vault.",
+    deletedNotice: "Secret deleted.",
+    refreshedNotice: "Reloaded system secrets.",
+    colKey: "Key",
+    colSource: "Source",
+    colDescription: "Description",
+    colUpdated: "Updated",
+    colMode: "Mode",
+    colActions: "Actions",
+    never: "Never",
+    cardListSecrets: "Listed available secret keys",
+    cardHasSecret: "Checked whether a secret key exists",
+  },
+});
