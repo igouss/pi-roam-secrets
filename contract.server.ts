@@ -31,6 +31,7 @@ export const SecretStore = secretsStorePlugin.local("secret-store", {
   version: 1,
   params: {},
   members: {
+    entries: arr(SecretEntryMeta),
     get: method(obj({ namespace: SecretNamespace, key: SecretKey }), union([str(), nul()])),
     has: method(obj({ namespace: SecretNamespace, key: SecretKey }), bool()),
     list: method(obj({ namespace: opt(SecretNamespace) }), arr(SecretEntryMeta)),

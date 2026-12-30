@@ -1,6 +1,6 @@
 {
   "name": "igouss-secrets",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Unified namespaced secret store for Pi Roam: read-only host-mounted system secrets alongside read/write Pi Roam-managed secrets encrypted in the Pi Secrets vault.",
   "license": "MIT",
   "type": "module",

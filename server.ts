@@ -211,7 +211,12 @@ export default defineFacet((host) => {
       return null;
     };
 
+    const entries = self.derive([storage.snapshot], ([snap]) =>
+      combineEntries(getSystemSnapshot(), snap.entries),
+    );
+
     return {
+      entries,
       get: ({ namespace, key }, ctx) => {
         assertValidKey(key);
         if (namespace === "system") {
